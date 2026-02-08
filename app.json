@@ -43,6 +43,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "d71fa428-a93b-4f13-b364-4da07469ef5e"
+      }
+    },
+    "owner": "haskell54"
   }
 }
